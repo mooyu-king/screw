@@ -1,3 +1,6 @@
 :HL["/_next/static/css/ff63bde304d28888.css","style"]
 :HL["/_next/static/css/a6b725e3b0c8098f.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"admin","param":null,"prefetchHints":4192,"slots":{"children":{"name":"events","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"Xm8-gYvw9srhtOx9Xmr7V"}
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"events","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"admin","h":96,"c":"$Q2"}]]
+0:{"b":"WgdGsw5XhaMzRAcXCeCKo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

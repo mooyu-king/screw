@@ -1,4 +1,5 @@
 :HL["/_next/static/css/ff63bde304d28888.css","style"]
 :HL["/art/hero.svg","image"]
 :HL["/art/workshop.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"Xm8-gYvw9srhtOx9Xmr7V"}
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"WgdGsw5XhaMzRAcXCeCKo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
