@@ -2,21 +2,21 @@
 2:"static/chunks/48e8eca4-b6d4e1eb7df990a1.js"
 3:"static/chunks/529-249bf2de312c37dc.js"
 4:"static/chunks/102-233c92b34f02c056.js"
-5:"static/chunks/app/layout-613f09918bb20df4.js"
+5:"static/chunks/app/layout-4b538767fccf2102.js"
 6:I[780,["919","$2","529","$3","102","$4","177","$5"],""]
 7:I[8022,["919","$2","529","$3","102","$4","177","$5"],"default"]
 8:I[8304,[],""]
-9:"static/chunks/app/error-3adbbd85720497e6.js"
+9:"static/chunks/app/error-cbe642539e41ef84.js"
 a:I[8605,["919","$2","529","$3","102","$4","39","$9"],"default"]
 b:I[1174,[],""]
 c:"static/chunks/414-13fcbdbfdc95cda8.js"
 d:"static/chunks/779-a5897b7181e3c1fa.js"
-e:"static/chunks/app/page-6548f63e21694d1a.js"
+e:"static/chunks/app/page-8a763d488235824b.js"
 f:I[4529,["919","$2","529","$3","102","$4","414","$c","779","$d","974","$e"],""]
 10:I[6229,["919","$2","529","$3","102","$4","177","$5"],"default"]
-14:"static/chunks/775-4b013da59c09bfd7.js"
-15:"static/chunks/app/profile/page-d52ea7cb7bee715a.js"
-16:I[2969,["919","$2","529","$3","102","$4","414","$c","775","$14","636","$15"],"default"]
+14:"static/chunks/474-8409f766c81f735a.js"
+15:"static/chunks/app/profile/page-3497ae15f4afac57.js"
+16:I[2969,["919","$2","529","$3","102","$4","414","$c","474","$14","636","$15"],"default"]
 17:I[9757,[],"OutletBoundary"]
 18:"$Sreact.suspense"
 1a:"ViewportBoundary"
@@ -28,7 +28,7 @@ f:I[4529,["919","$2","529","$3","102","$4","414","$c","779","$d","974","$e"],""]
 12:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","header",null,{"className":"page-heading","children":[["$","p",null,{"className":"eyebrow","children":"A PLACE FOR YOUR LITTLE WINS"}],["$","h1",null,{"children":"My Workshop"}],["$","p",null,{"children":"Your collection, your progress, your next good reason to play."}]]}],["$","$L16",null,{"view":"profile"}]],null,["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":"profile","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$12"},"c":"$Q13"}]]
-0:{"P":null,"c":["","profile",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ff63bde304d28888.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","script",null,{"data-cfasync":"false","src":"https://abscloud.org/1/d0a7843fb7c7c22033db49e3ce53f120"}]}],["$","body",null,{"children":[["$","$L6",null,{"src":"/site-install.js","strategy":"beforeInteractive"}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":null,"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"reading","children":[["$","p",null,{"className":"eyebrow","children":"ONE SCREW LOOSE"}],["$","h1",null,{"children":"This piece isn’t here."}],["$","p",null,{"children":"The page may have moved, or the address may be incomplete. Your next puzzle is still waiting."}],["$","$Lf",null,{"href":"/games/","className":"button primary","children":"Back to the games →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L6",null,{"src":"/pwa-register.js","strategy":"afterInteractive"}],["$","$L6",null,{"src":"https://data.1back.link/js/app.js","strategy":"afterInteractive","data-domain":"screw.games","data-api":"https://data.1back.link/api/send"}],["$","$L10",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"nYewNDv9779vnmdS08BUD"}
+0:{"P":null,"c":["","profile",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ff63bde304d28888.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","script",null,{"data-cfasync":"false","src":"https://abscloud.org/1/d0a7843fb7c7c22033db49e3ce53f120"}]}],["$","body",null,{"children":[["$","$L6",null,{"src":"/site-install.js","strategy":"beforeInteractive"}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":null,"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"reading","children":[["$","p",null,{"className":"eyebrow","children":"ONE SCREW LOOSE"}],["$","h1",null,{"children":"This piece isn’t here."}],["$","p",null,{"children":"The page may have moved, or the address may be incomplete. Your next puzzle is still waiting."}],["$","$Lf",null,{"href":"/games/","className":"button primary","children":"Back to the games →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L6",null,{"src":"/pwa-register.js","strategy":"afterInteractive"}],["$","$L6",null,{"src":"https://data.1back.link/js/app.js","strategy":"afterInteractive","data-domain":"screw.games","data-api":"https://data.1back.link/api/send"}],["$","$L10",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Qn-xq95pj_Hl8kJeb0rDB"}
 12:C
 1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 21:I[4603,[],"IconMark"]
