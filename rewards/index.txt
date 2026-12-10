@@ -1,38 +1,38 @@
 1:"$Sreact.fragment"
-2:"static/chunks/3aa416d8-be6a19863b6bec04.js"
-3:"static/chunks/548-22da96c9a1a30027.js"
-4:"static/chunks/685-8f235f6f93c6a630.js"
-5:"static/chunks/app/layout-c6a2e611731188ae.js"
-6:I[2473,["69","$2","548","$3","685","$4","177","$5"],""]
-7:I[9891,["69","$2","548","$3","685","$4","177","$5"],"default"]
-8:I[2745,[],""]
-9:"static/chunks/app/error-780115022b3a26c1.js"
-a:I[8091,["69","$2","548","$3","685","$4","39","$9"],"default"]
-b:I[2989,[],""]
-c:"static/chunks/108-bfce71cc48bbdc2d.js"
-d:"static/chunks/547-88e96b388a887260.js"
-e:"static/chunks/app/page-de17314679e785cd.js"
-f:I[7548,["69","$2","548","$3","685","$4","108","$c","547","$d","974","$e"],""]
-10:I[3677,["69","$2","548","$3","685","$4","177","$5"],"default"]
-14:"static/chunks/130-35e4d92a106294b4.js"
-15:"static/chunks/app/rewards/page-279a36c7778047b2.js"
-16:I[7899,["69","$2","548","$3","685","$4","108","$c","130","$14","313","$15"],"default"]
+2:"static/chunks/48e8eca4-b6d4e1eb7df990a1.js"
+3:"static/chunks/529-249bf2de312c37dc.js"
+4:"static/chunks/102-233c92b34f02c056.js"
+5:"static/chunks/app/layout-765cb8b9eef859db.js"
+6:I[780,["919","$2","529","$3","102","$4","177","$5"],""]
+7:I[8022,["919","$2","529","$3","102","$4","177","$5"],"default"]
+8:I[8304,[],""]
+9:"static/chunks/app/error-e05e4f92b4657e46.js"
+a:I[8605,["919","$2","529","$3","102","$4","39","$9"],"default"]
+b:I[1174,[],""]
+c:"static/chunks/414-13fcbdbfdc95cda8.js"
+d:"static/chunks/779-a5897b7181e3c1fa.js"
+e:"static/chunks/app/page-eae6bf32c59039e0.js"
+f:I[4529,["919","$2","529","$3","102","$4","414","$c","779","$d","974","$e"],""]
+10:I[6229,["919","$2","529","$3","102","$4","177","$5"],"default"]
+14:"static/chunks/728-5cb7cc4124822177.js"
+15:"static/chunks/app/rewards/page-086b5e05d3c04691.js"
+16:I[2969,["919","$2","529","$3","102","$4","414","$c","728","$14","313","$15"],"default"]
 19:"ViewportBoundary"
-1a:I[4444,[],"$19"]
+1a:I[9757,[],"$19"]
 1c:"MetadataBoundary"
-1d:I[4444,[],"$1c"]
+1d:I[9757,[],"$1c"]
 1e:"$Sreact.suspense"
-20:I[3227,[],"default",1]
+20:I[8847,[],"default",1]
 :HL["/_next/static/css/ff63bde304d28888.css","style"]
 12:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","header",null,{"className":"page-heading","children":[["$","p",null,{"className":"eyebrow","children":"LITTLE WINS ADD UP"}],["$","h1",null,{"children":"A workshop that grows with you."}],["$","p",null,{"children":"Play. Learn. Collect something worth coming back to. Keep your lifetime progress. Choose how to spend your earned Points."}]]}],["$","p",null,{"className":"notice","children":"Sign in before starting a run. Clear Level 1 for 2 Points or Level 2 for 10 Points, then exchange your balance for helpers and finishes."}],["$","$L16",null,{"view":"rewards"}],["$","section",null,{"className":"reading","children":[["$","h2",null,{"children":"Daily login rewards"}],["$","p",null,{"children":"Signed-in accounts receive 10 Points on their first visit each UTC day. Consecutive days 3, 7, 14 and 30 add 20, 50, 100 and 200 bonus Points: 670 Points over a complete 30-day cycle. The cycle repeats while your total streak continues. Missing a day restarts the streak, but keeps your earned assets. Login rewards are separate from game clear rewards and require the connected account service."}],["$","h2",null,{"children":"How verified points work"}],["$","p",null,{"children":"The game service replays your moves before awarding Points. Each completed Level 1 run earns 2 Points; each completed Level 2 run earns 10. Helpers do not reduce the clear reward. Failed runs earn no clear Points, and milestones do not add extra Points."}],["$","p",null,{"children":"All six games use the same account balance. Retry is free. Each run can be rewarded only once, even if saving is retried after a connection failure. Sign in before starting a fresh run; guest practice cannot be converted into verified Points."}],["$","h2",null,{"children":"Spendable balance and permanent ownership"}],["$","p",null,{"children":"Earned Points increase both your lifetime total and spendable balance. Buying an item reduces only the balance. Purchased backgrounds and screw finishes remain yours; equip them independently in My Workshop and the current games. Cosmetic finishes keep sorting colors and symbols intact."}],["$","h2",null,{"children":"Helpers and sharing"}],["$","p",null,{"children":"Helper inventory carries over between days. Hint highlights a verified continuation, Undo restores the previous move, and Rescue adds temporary space in Level 2. Hint costs 2 Points, Undo costs 2 and Rescue costs 5. New accounts receive one of each. Inventory carries over, with each type limited to once per run. A run completed with helpers still earns its clear badge and first-clear achievement; a perfect run requires no helpers."}],"$L17"]}]],null,"$L18"]}],"p":false,"v":null}}]]
 11:[["children",{"s":"rewards","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$12"},"c":"$Q13"}]]
-0:{"P":null,"c":["","rewards",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ff63bde304d28888.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","script",null,{"data-cfasync":"false","src":"https://abscloud.org/1/d0a7843fb7c7c22033db49e3ce53f120"}]}],["$","body",null,{"children":[["$","$L6",null,{"src":"/site-install.js","strategy":"beforeInteractive"}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":null,"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"reading","children":[["$","p",null,{"className":"eyebrow","children":"ONE SCREW LOOSE"}],["$","h1",null,{"children":"This piece isn’t here."}],["$","p",null,{"children":"The page may have moved, or the address may be incomplete. Your next puzzle is still waiting."}],["$","$Lf",null,{"href":"/games/","className":"button primary","children":"Back to the games →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L6",null,{"src":"/pwa-register.js","strategy":"afterInteractive"}],["$","$L6",null,{"src":"https://data.1back.link/js/app.js","strategy":"afterInteractive","data-domain":"screw.games","data-api":"https://data.1back.link/api/send"}],["$","$L10",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":"$L1b"}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"v39Wx5rxbMs9Ihdv1AVrE"}
-21:I[4444,[],"OutletBoundary"]
+0:{"P":null,"c":["","rewards",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ff63bde304d28888.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":["$","script",null,{"data-cfasync":"false","src":"https://abscloud.org/1/d0a7843fb7c7c22033db49e3ce53f120"}]}],["$","body",null,{"children":[["$","$L6",null,{"src":"/site-install.js","strategy":"beforeInteractive"}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":null,"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"reading","children":[["$","p",null,{"className":"eyebrow","children":"ONE SCREW LOOSE"}],["$","h1",null,{"children":"This piece isn’t here."}],["$","p",null,{"children":"The page may have moved, or the address may be incomplete. Your next puzzle is still waiting."}],["$","$Lf",null,{"href":"/games/","className":"button primary","children":"Back to the games →"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L6",null,{"src":"/pwa-register.js","strategy":"afterInteractive"}],["$","$L6",null,{"src":"https://data.1back.link/js/app.js","strategy":"afterInteractive","data-domain":"screw.games","data-api":"https://data.1back.link/api/send"}],["$","$L10",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":"$L1b"}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L1f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$20",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"w7C_Hu5Qdx7TG01A0CNso"}
+21:I[9757,[],"OutletBoundary"]
 12:C
 17:["$","p",null,{"children":"After using all three helpers, the configured share reward offers one Rescue for your inventory, usable in a later run. Sharing is optional and Retry stays free. The site records your confirmation of sharing, not independent verification that a social post was published. Purchases, inventory and verified rewards require the configured game service. Local practice does not award verified Points."}]
 18:["$","$L21",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]
 1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-23:I[5229,[],"IconMark"]
+23:I[4603,[],"IconMark"]
 1f:[["$","title","0",{"children":"Screw Points & Rewards – Make the Workshop Yours"}],["$","meta","1",{"name":"description","content":"Learn how verified Screw Points and Level 2 milestones work. Explore backgrounds, screw finishes, helper inventory and balance rules."}],["$","link","2",{"rel":"manifest","href":"/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"keywords","content":"Screw Points & Rewards,Screw Game,Screw Games"}],["$","meta","4",{"name":"robots","content":"index, follow, max-image-preview:large"}],["$","link","5",{"rel":"canonical","href":"https://screw.games/rewards/"}],["$","meta","6",{"property":"og:title","content":"Screw Points & Rewards – Make the Workshop Yours"}],["$","meta","7",{"property":"og:description","content":"Learn how verified Screw Points and Level 2 milestones work. Explore backgrounds, screw finishes, helper inventory and balance rules."}],["$","meta","8",{"property":"og:url","content":"https://screw.games/rewards/"}],["$","meta","9",{"property":"og:site_name","content":"Screw Game"}],["$","meta","10",{"property":"og:image","content":"https://screw.games/share.png"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:image:alt","content":"Screw Game — one more turn"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Screw Points & Rewards – Make the Workshop Yours"}],["$","meta","17",{"name":"twitter:description","content":"Learn how verified Screw Points and Level 2 milestones work. Explore backgrounds, screw finishes, helper inventory and balance rules."}],["$","meta","18",{"name":"twitter:image","content":"https://screw.games/share.png"}],["$","link","19",{"rel":"shortcut icon","href":"/logo.svg"}],["$","link","20",{"rel":"icon","href":"/logo.svg"}],["$","$L23","21",{}]]
 22:null
