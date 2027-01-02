@@ -95,3 +95,5 @@ main.arc-page{display:block;padding:0 0 16px;width:min(1080px,94%);margin:0 auto
 .arc-root .arc-tools{flex-wrap:wrap}
 .arc-root .arc-section img{height:auto;object-fit:contain}
 @media(max-width:600px){.arc-root .arc-header{gap:6px;flex-wrap:wrap}.arc-root .arc-header summary,.arc-root .arc-header a{display:flex;align-items:center}}
+
+.arc-window.arc-running:has(iframe[src*="/player/bait-the-chef/"]){height:auto;aspect-ratio:16/9}
